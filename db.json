@@ -1,0 +1,249 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "KAIROS Chrono Elite",
+      "category": "Men",
+      "price": 12999,
+      "description": "Premium stainless steel chronograph with a sophisticated luxury finish.",
+      "stock": 4,
+      "image": "/images/products/chrono-elite.jpg"
+    },
+    {
+      "id": "2",
+      "name": "KAIROS Royal Classic",
+      "category": "Unisex",
+      "price": 9999,
+      "description": "Elegant minimalist dial with a timeless stainless steel design.",
+      "stock": 5,
+      "image": "/images/products/royal-classic.jpg"
+    },
+    {
+      "id": "3",
+      "name": "KAIROS Midnight Shadow",
+      "category": "Men",
+      "price": 15999,
+      "description": "Bold all-black luxury watch with a modern and powerful appearance.",
+      "stock": -1,
+      "image": "/images/products/midnight-shadow.jpg"
+    },
+    {
+      "id": "4",
+      "name": "KAIROS Ocean Blue",
+      "category": "Men",
+      "price": 11999,
+      "description": "Deep blue dial paired with a polished silver stainless steel strap.",
+      "stock": 7,
+      "image": "/images/products/ocean-blue.jpg"
+    },
+    {
+      "id": "5",
+      "name": "KAIROS Rose Prestige",
+      "category": "Women",
+      "price": 19999,
+      "description": "Rose gold luxury watch with an elegant and refined design.",
+      "stock": 5,
+      "image": "/images/products/rose-prestige.jpg"
+    },
+    {
+      "id": "6",
+      "name": "KAIROS Golden Heritage",
+      "category": "Unisex",
+      "price": 18999,
+      "description": "Classic gold-tone finish inspired by timeless luxury.",
+      "stock": 5,
+      "image": "/images/products/golden-heritage.jpg"
+    },
+    {
+      "id": "7",
+      "name": "KAIROS Carbon Edge",
+      "category": "Men",
+      "price": 16999,
+      "description": "Contemporary carbon-inspired design with a sporty luxury look.",
+      "stock": 9,
+      "image": "/images/products/carbon-edge.jpg"
+    },
+    {
+      "id": "8",
+      "name": "KAIROS Moonlight",
+      "category": "Women",
+      "price": 13999,
+      "description": "Elegant silver-tone watch with a delicate and graceful appearance.",
+      "stock": 2,
+      "image": "/images/products/moonlight.jpg"
+    },
+    {
+      "id": "9",
+      "name": "KAIROS Imperial",
+      "category": "Men",
+      "price": 29999,
+      "description": "Premium luxury chronograph featuring a bold statement design.",
+      "stock": 3,
+      "image": "/images/products/imperial.jpg"
+    },
+    {
+      "id": "10",
+      "name": "KAIROS Minimal One",
+      "category": "Unisex",
+      "price": 7999,
+      "description": "Clean minimalist watch designed for everyday sophistication.",
+      "stock": 12,
+      "image": "/images/products/minimal-one.jpg"
+    },
+    {
+      "id": "11",
+      "name": "KAIROS Sapphire",
+      "category": "Women",
+      "price": 18499,
+      "description": "Beautiful sapphire-blue dial with a premium polished finish.",
+      "stock": 4,
+      "image": "/images/products/sapphire.jpg"
+    },
+    {
+      "id": "12",
+      "name": "KAIROS Titan Pro",
+      "category": "Men",
+      "price": 24999,
+      "description": "Strong titanium-inspired luxury design with a bold modern dial.",
+      "stock": 5,
+      "image": "/images/products/titan-pro.jpg"
+    },
+    {
+      "id": "13",
+      "name": "KAIROS Vintage Soul",
+      "category": "Unisex",
+      "price": 11499,
+      "description": "Vintage-inspired design combining classic styling with modern elegance.",
+      "stock": 7,
+      "image": "/images/products/vintage-soul.jpg"
+    },
+    {
+      "id": "14",
+      "name": "KAIROS Aurora",
+      "category": "Women",
+      "price": 19499,
+      "description": "Premium rose-gold styling with a sophisticated contemporary dial.",
+      "stock": 5,
+      "image": "/images/products/aurora.jpg"
+    },
+    {
+      "id": "15",
+      "name": "KAIROS Signature",
+      "category": "Unisex",
+      "price": 23999,
+      "description": "Exclusive signature collection featuring a refined luxury finish.",
+      "stock": 3,
+      "image": "/images/products/signature.jpg"
+    }
+  ],
+  "users": [
+    {
+      "name": "muhammda",
+      "email": "fabinmuhammad907@gmail.com",
+      "password": "1234",
+      "id": "dpmy1Ua-VKY"
+    },
+    {
+      "name": "fabin",
+      "email": "fabinmuhammad906@gmail.com",
+      "password": "123",
+      "id": "IIB0OsQJVRw"
+    },
+    {
+      "name": "fabin",
+      "email": "fabin907@gmail.com",
+      "password": "123",
+      "id": "dJDkgeKt8FM"
+    }
+  ],
+  "cart": [
+    {
+      "productId": "1",
+      "quantity": 1,
+      "userId": "dJDkgeKt8FM",
+      "id": "hFEZ_3wzW2I"
+    }
+  ],
+  "wishlist": [
+    {
+      "productId": "2",
+      "id": "zQ0uU5NmeNo"
+    },
+    {
+      "productId": "3",
+      "id": "Qe7VEOxHzIA"
+    },
+    {
+      "productId": "5",
+      "id": "9aL1JUa5io8"
+    },
+    {
+      "productId": "10",
+      "id": "xqM-OumDaQs"
+    },
+    {
+      "productId": "2",
+      "userId": "dpmy1Ua-VKY",
+      "id": "spFjs7bdIxY"
+    }
+  ],
+  "orders": [
+    {
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 1,
+          "price": 9999
+        }
+      ],
+      "total": 9999,
+      "createdAt": "2026-11-28T07:26:09.630Z",
+      "status": "placed",
+      "userId": "dpmy1Ua-VKY",
+      "id": "CSuoUcTTHg8"
+    },
+    {
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 2,
+          "price": 9999
+        }
+      ],
+      "total": 19998,
+      "createdAt": "2026-11-28T07:27:10.669Z",
+      "status": "placed",
+      "userId": "IIB0OsQJVRw",
+      "id": "099_R2OUgq0"
+    },
+    {
+      "items": [
+        {
+          "productId": "3",
+          "quantity": 1,
+          "price": 15999
+        }
+      ],
+      "total": 15999,
+      "createdAt": "2026-11-28T07:37:08.553Z",
+      "status": "placed",
+      "userId": "dpmy1Ua-VKY",
+      "id": "wR1fwFTfI5w"
+    },
+    {
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        }
+      ],
+      "total": 12999,
+      "createdAt": "2026-11-28T07:58:26.917Z",
+      "status": "placed",
+      "userId": "dpmy1Ua-VKY",
+      "id": "QRvDOwgCBr0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

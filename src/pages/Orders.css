@@ -1,0 +1,148 @@
+
+.orders-page {
+  max-width: 1100px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.orders-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.orders-subtitle {
+  color: var(--color-gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.orders-header h1 {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.orders-header > p:last-child {
+  color: var(--color-muted);
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.order-card {
+  background: #fff;
+  border: 1px solid #e9e5dc;
+  padding: 28px;
+}
+
+.order-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e9e5dc;
+}
+
+.order-label {
+  color: var(--color-muted);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.order-header h2 {
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.order-status {
+  padding: 8px 16px;
+  background: #f1eee5;
+  color: #806b43;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.order-details {
+  display: flex;
+  gap: 60px;
+  padding: 22px 0;
+  border-bottom: 1px solid #e9e5dc;
+}
+
+.order-details p {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-weight: 600;
+}
+
+.order-details span {
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.order-products {
+  padding-top: 24px;
+}
+
+.order-products h3 {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eeeae2;
+}
+
+.order-product:last-child {
+  border-bottom: none;
+}
+
+.order-product-image {
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;
+  background: #f3f0e9;
+}
+
+.order-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.order-product-info h4 {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.order-product-info p {
+  color: var(--color-muted);
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.orders-empty {
+  text-align: center;
+  padding: 80px 20px;
+  font-family: var(--font-heading);
+  font-weight: 400;
+}

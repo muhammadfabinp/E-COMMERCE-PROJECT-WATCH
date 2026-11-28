@@ -1,0 +1,151 @@
+
+.cart-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  min-height: 80vh;
+}
+
+.cart-title {
+  font-family: var(--font-heading);
+  font-size: 38px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.cart-container {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 40px;
+  align-items: start;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 25px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e9e5dc;
+}
+
+.cart-image {
+  width: 160px;
+  height: 170px;
+  flex-shrink: 0;
+  background: #f3f0e9;
+}
+
+.cart-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h2 {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.cart-price {
+  color: var(--color-muted);
+  margin-bottom: 15px;
+}
+
+.cart-quantity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 15px;
+}
+
+.cart-quantity button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #dedbd3;
+  background: transparent;
+  font-size: 18px;
+}
+
+.cart-quantity button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cart-subtotal {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.cart-stock-message {
+  color: #9a7135;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.cart-remove {
+  border: none;
+  background: transparent;
+  color: #a34d43;
+  text-decoration: underline;
+  font-size: 13px;
+}
+
+.cart-summary {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e9e5dc;
+}
+
+.cart-summary h2 {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.cart-summary p {
+  font-size: 18px;
+  font-weight: 600;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e9e5dc;
+  margin-bottom: 22px;
+}
+
+.place-order-button {
+  width: 100%;
+  padding: 15px;
+  background: var(--color-dark);
+  color: #fff;
+  border: 1px solid var(--color-dark);
+  transition: 0.3s;
+}
+
+.place-order-button:hover {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+.place-order-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 80px 20px;
+  font-family: var(--font-heading);
+  font-weight: 400;
+}

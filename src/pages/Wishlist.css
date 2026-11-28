@@ -1,0 +1,118 @@
+
+.wishlist-page {
+  max-width: 1200px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.wishlist-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.wishlist-subtitle {
+  color: var(--color-gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.wishlist-header h1 {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.wishlist-header > p:last-child {
+  color: var(--color-muted);
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.wishlist-card {
+  background: #fff;
+  border: 1px solid #e9e5dc;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.wishlist-image {
+  width: 100%;
+  height: 260px;
+  background: #f3f0e9;
+}
+
+.wishlist-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 18px;
+}
+
+.wishlist-info {
+  padding: 22px;
+}
+
+.wishlist-info h2 {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.wishlist-price {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.wishlist-move-button {
+  width: 100%;
+  padding: 13px;
+  background: var(--color-dark);
+  color: #fff;
+  border: 1px solid var(--color-dark);
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.wishlist-move-button:hover {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+.wishlist-remove-button {
+  width: 100%;
+  padding: 11px;
+  background: transparent;
+  color: #a34d43;
+  border: 1px solid #e9e5dc;
+  transition: 0.3s;
+}
+
+.wishlist-remove-button:hover {
+  background: #f8eeee;
+}
+
+.wishlist-move-button:disabled,
+.wishlist-remove-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.wishlist-empty {
+  text-align: center;
+  padding: 80px 20px;
+  font-family: var(--font-heading);
+  font-weight: 400;
+}

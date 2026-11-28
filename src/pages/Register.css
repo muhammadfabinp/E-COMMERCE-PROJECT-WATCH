@@ -1,0 +1,93 @@
+.register-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: var(--color-bg);
+}
+
+.register-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 45px 40px;
+  background: #fff;
+  border: 1px solid #e9e5dc;
+  text-align: center;
+}
+
+.register-label {
+  color: var(--color-gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.register-container h1 {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.register-description {
+  color: var(--color-muted);
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e5e0d7;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.register-container input:focus {
+  border-color: var(--color-gold);
+}
+
+.register-container form button {
+  padding: 15px;
+  border: none;
+  background: var(--color-dark);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.register-container form button:hover {
+  background: var(--color-gold);
+}
+
+.register-container form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.register-message {
+  color: var(--color-gold);
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.register-login {
+  margin-top: 25px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.register-login a {
+  color: var(--color-gold);
+  font-weight: 700;
+}
