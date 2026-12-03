@@ -2,7 +2,7 @@ import { useWishlist } from "../hooks/useWishlist";
 import { useQuery } from "@tanstack/react-query";
 import { getProducts } from "../services/productService";
 import { useCart } from "../hooks/useCart";
-import "./Wishlist.css";
+import "../styles/Wishlist.css";
 
 
 function Wishlist() {

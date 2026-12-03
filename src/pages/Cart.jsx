@@ -4,7 +4,7 @@ import { getProducts } from "../services/productService";
 import { useOrders } from "../hooks/useOrders";
 import { Link } from "react-router-dom";
 import { updateProductStock } from "../services/productService";
-import "./Cart.css";
+import "../styles/Cart.css";
 
 function Cart() {
   const { cartQuery, removeCartMutation, updateCartMutation } = useCart();

@@ -5,7 +5,8 @@ import { useMutation } from "@tanstack/react-query";
 import { useDispatch } from "react-redux";
 import { login } from "../redux/authSlice";
 import { getUsers } from "../services/userService";
-import "./Login.css";
+import "../styles/Login.css";
+
 function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");

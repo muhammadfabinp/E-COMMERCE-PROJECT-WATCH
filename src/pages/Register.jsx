@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useMutation } from "@tanstack/react-query";
 import { getUsers, registerUser } from "../services/userService";
-import "./Register.css";
+import "../styles/Register.css";
 
 function Register() {
   const [name, setName] = useState("");
@@ -19,7 +19,6 @@ const registerMutation = useMutation({
 const existingUser = users.find(
  (user) => user.email === userData.email
       );
-
  if (existingUser) {
         throw new Error("Email already registered!");
      }
@@ -52,6 +51,8 @@ const handleRegister = (e) => {
       name,
       email,
       password,
+      phone: "",
+      addresses: []
     });
   };
 

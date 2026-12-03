@@ -6,7 +6,7 @@
       "category": "Men",
       "price": 12999,
       "description": "Premium stainless steel chronograph with a sophisticated luxury finish.",
-      "stock": 4,
+      "stock": 0,
       "image": "/images/products/chrono-elite.jpg"
     },
     {
@@ -15,7 +15,7 @@
       "category": "Unisex",
       "price": 9999,
       "description": "Elegant minimalist dial with a timeless stainless steel design.",
-      "stock": 5,
+      "stock": -1,
       "image": "/images/products/royal-classic.jpg"
     },
     {
@@ -33,7 +33,7 @@
       "category": "Men",
       "price": 11999,
       "description": "Deep blue dial paired with a polished silver stainless steel strap.",
-      "stock": 7,
+      "stock": 4,
       "image": "/images/products/ocean-blue.jpg"
     },
     {
@@ -69,7 +69,7 @@
       "category": "Women",
       "price": 13999,
       "description": "Elegant silver-tone watch with a delicate and graceful appearance.",
-      "stock": 2,
+      "stock": 0,
       "image": "/images/products/moonlight.jpg"
     },
     {
@@ -105,7 +105,7 @@
       "category": "Men",
       "price": 24999,
       "description": "Strong titanium-inspired luxury design with a bold modern dial.",
-      "stock": 5,
+      "stock": 2,
       "image": "/images/products/titan-pro.jpg"
     },
     {
@@ -139,29 +139,57 @@
   "users": [
     {
       "name": "muhammda",
-      "email": "fabinmuhammad907@gmail.com",
+      "email": "fabi907@gmail.com",
       "password": "1234",
+      "phone": "",
+      "addresses": [],
       "id": "dpmy1Ua-VKY"
     },
     {
       "name": "fabin",
-      "email": "fabinmuhammad906@gmail.com",
+      "email": "fabin906@gmail.com",
       "password": "123",
+      "phone": "",
+      "addresses": [],
       "id": "IIB0OsQJVRw"
     },
     {
       "name": "fabin",
       "email": "fabin907@gmail.com",
       "password": "123",
+      "phone": "",
+      "addresses": [],
       "id": "dJDkgeKt8FM"
+    },
+    {
+      "name": "fabin",
+      "email": "fabin1@gmail.com",
+      "password": "123",
+      "phone": "",
+      "addresses": [],
+      "id": "SBasazfjBY4"
+    },
+    {
+      "name": "muthu",
+      "email": "muthu@gmail.com",
+      "password": "123",
+      "phone": "",
+      "addresses": [],
+      "id": "_xyO5mJEhCU"
     }
   ],
   "cart": [
     {
-      "productId": "1",
+      "productId": "5",
+      "quantity": 2,
+      "userId": "dJDkgeKt8FM",
+      "id": "1R5jI5O3oxU"
+    },
+    {
+      "productId": "4",
       "quantity": 1,
       "userId": "dJDkgeKt8FM",
-      "id": "hFEZ_3wzW2I"
+      "id": "l3pxiQOHCRc"
     }
   ],
   "wishlist": [
@@ -183,8 +211,8 @@
     },
     {
       "productId": "2",
-      "userId": "dpmy1Ua-VKY",
-      "id": "spFjs7bdIxY"
+      "userId": "_xyO5mJEhCU",
+      "id": "-ThOB9OTgcs"
     }
   ],
   "orders": [
@@ -243,6 +271,179 @@
       "status": "placed",
       "userId": "dpmy1Ua-VKY",
       "id": "QRvDOwgCBr0"
+    },
+    {
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        }
+      ],
+      "total": 12999,
+      "createdAt": "2026-11-28T08:33:51.126Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "uoZx4Ufpk28"
+    },
+    {
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 4,
+          "price": 9999
+        }
+      ],
+      "total": 39996,
+      "createdAt": "2026-11-28T08:37:19.988Z",
+      "status": "placed",
+      "userId": "dpmy1Ua-VKY",
+      "id": "jtXwTBoSxgs"
+    },
+    {
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        },
+        {
+          "productId": "2",
+          "quantity": 1,
+          "price": 9999
+        }
+      ],
+      "total": 22998,
+      "createdAt": "2026-11-28T10:46:07.982Z",
+      "status": "placed",
+      "userId": "dpmy1Ua-VKY",
+      "id": "eJN-EtPtLq0"
+    },
+    {
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        }
+      ],
+      "total": 12999,
+      "createdAt": "2026-11-28T10:46:36.753Z",
+      "status": "placed",
+      "userId": "dpmy1Ua-VKY",
+      "id": "OLucZ6A9nPI"
+    },
+    {
+      "items": [
+        {
+          "productId": "8",
+          "quantity": 2,
+          "price": 13999
+        }
+      ],
+      "total": 27998,
+      "createdAt": "2026-11-28T11:38:14.398Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "mFw5p6D73rw"
+    },
+    {
+      "items": [
+        {
+          "productId": "2",
+          "quantity": 1,
+          "price": 9999
+        }
+      ],
+      "total": 9999,
+      "createdAt": "2026-11-28T11:39:16.687Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "0aIX9Y3cP40"
+    },
+    {
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        }
+      ],
+      "total": 12999,
+      "createdAt": "2026-11-28T11:41:21.430Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "DuzhWLb1rcs"
+    },
+    {
+      "items": [
+        {
+          "productId": "12",
+          "quantity": 2,
+          "price": 24999
+        }
+      ],
+      "total": 49998,
+      "createdAt": "2026-11-29T07:24:53.203Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "f162lwgSQls"
+    },
+    {
+      "items": [
+        {
+          "productId": "4",
+          "quantity": 1,
+          "price": 11999
+        }
+      ],
+      "total": 11999,
+      "createdAt": "2026-11-30T06:35:56.844Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "K0xLHC534JY"
+    },
+    {
+      "items": [
+        {
+          "productId": "4",
+          "quantity": 1,
+          "price": 11999
+        }
+      ],
+      "total": 11999,
+      "createdAt": "2026-11-30T06:51:25.244Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "tS-SfZH0EGg"
+    },
+    {
+      "items": [
+        {
+          "productId": "12",
+          "quantity": 1,
+          "price": 24999
+        }
+      ],
+      "total": 24999,
+      "createdAt": "2026-11-30T13:08:23.880Z",
+      "status": "placed",
+      "userId": "dJDkgeKt8FM",
+      "id": "Z1LoE3NbNcs"
+    },
+    {
+      "items": [
+        {
+          "productId": "4",
+          "quantity": 1,
+          "price": 11999
+        }
+      ],
+      "total": 11999,
+      "createdAt": "2026-12-01T09:17:48.810Z",
+      "status": "placed",
+      "userId": "IIB0OsQJVRw",
+      "id": "D0U-Ym2HjEw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

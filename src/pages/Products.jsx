@@ -3,7 +3,7 @@ import { getProducts } from "../services/productService";
 import { Link } from "react-router-dom";
 import { useWishlist } from "../hooks/useWishlist";
 import { useState } from "react";
-import "./Products.css";
+import "../styles/Products.css";
 
 function Products() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -26,7 +26,7 @@ function Products() {
 }
 
 const filteredProducts = selectedCategory === "All"
-    ? data
+    ? data 
     : data.filter(
         (item) => item.category === selectedCategory
       );
@@ -47,7 +47,7 @@ const searchedProducts = sortedProducts.filter((item) =>
   item.name.toLowerCase().includes(searchTerm.toLowerCase())
 );
 
-const productsPerPage = 5;
+const productsPerPage = 6;
 const totalPages = Math.ceil(
   searchedProducts.length / productsPerPage
 );

@@ -1,7 +1,7 @@
 import { useOrders } from "../hooks/useOrders";
 import { useQuery } from "@tanstack/react-query";
 import { getProducts } from "../services/productService";
-import "./Orders.css";
+import "../styles/Orders.css";
 
 function Orders() {
 const { ordersQuery } = useOrders();
