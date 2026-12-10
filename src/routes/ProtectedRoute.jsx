@@ -1,6 +1,5 @@
-
-import { useSelector } from "react-redux";
-import { Navigate, Outlet } from "react-router-dom";
+import { useSelector, useDispatch } from "react-redux";
+import { Navigate, Outlet, useNavigate } from "react-router-dom";
 
 function ProtectedRoute() {
   const isLoggedIn = useSelector(

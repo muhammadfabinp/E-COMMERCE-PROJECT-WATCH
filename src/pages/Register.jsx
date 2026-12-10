@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useMutation } from "@tanstack/react-query";
 import { getUsers, registerUser } from "../services/userService";
 import "../styles/Register.css";
@@ -11,7 +11,7 @@ function Register() {
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
   const [message, setMessage] = useState("");
-
+  const navigate=useNavigate()
 const registerMutation = useMutation({
     mutationFn: async (userData) => {
       const users = await getUsers();
@@ -31,6 +31,7 @@ const existingUser = users.find(
       setEmail("");
       setPassword("");
       setConfirmPassword("");
+      navigate("/login")
     },
 
  onError: (error) => {

@@ -1,21 +1,18 @@
 import { useCart } from "../hooks/useCart";
 import { useQuery } from "@tanstack/react-query";
 import { getProducts } from "../services/productService";
-import { useOrders } from "../hooks/useOrders";
-import { Link } from "react-router-dom";
-import { updateProductStock } from "../services/productService";
+import { useNavigate } from "react-router-dom";
 import "../styles/Cart.css";
 
 function Cart() {
   const { cartQuery, removeCartMutation, updateCartMutation } = useCart();
-  const { orderMutation } = useOrders();
   const { data: products, isPending, isError } = useQuery({
     queryKey: ["products"],
     queryFn: getProducts,
   });
 
   const { data: cart, isPending: cartLoading, isError: cartError } = cartQuery;
-
+  const navigate = useNavigate();
   if (isPending || cartLoading) return <h2>Loading cart...</h2>;
 
   if (isError || cartError) return <h2>Something went wrong!</h2>;
@@ -36,46 +33,6 @@ function Cart() {
     0
   );
 
-  const orderData = {
-  items: cartItems.map((item) => ({
-    productId: item.productId,
-    quantity: item.quantity,
-    price: item.product.price,
-  })),
-  total: total,
-  createdAt: new Date().toISOString(),
-  status: "placed",
-};
-
-const handlePlaceOrder = async () => {
-  if (orderMutation.isPending || cart.length === 0) {
-    return;
-  }
-
-  try {
-    await orderMutation.mutateAsync(orderData);
-    await Promise.all(
-cart.map(async (item) => {
-const product = products.find(
-          (product) => product.id === item.productId
-        );
-
-if (product) {
-const newStock = product.stock - item.quantity;
- await updateProductStock(product.id, newStock);
-        }
-      })
-    );
-await Promise.all(
-cart.map((item) =>
-removeCartMutation.mutateAsync(item.id)
-      )
-    );
-  } 
-catch (error) {
-    console.error("Order process failed:", error);
-  }
-};
 
 
 
@@ -162,16 +119,12 @@ disabled={removeCartMutation.isPending}
 
           <p>Total: ₹{total.toLocaleString("en-IN")}</p>
 <button
-   className="place-order-button"
-onClick={handlePlaceOrder}
-disabled={orderMutation.isPending ||removeCartMutation.isPending ||orderMutation.isSuccess ||cart.length === 0 }
-          >
-{orderMutation.isPending
-              ? "Placing Order..."
-              : orderMutation.isSuccess
-              ? "Order Placed"
-              : "Place Order"}
-          </button>
+  className="place-order-button"
+  onClick={() => navigate("/checkout")}
+  disabled={cartItems.length === 0}
+>
+  Proceed to Checkout
+</button>
         </div>
       </div>
     )}

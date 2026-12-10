@@ -53,6 +53,23 @@ return (
   </p>
             </div>
 
+<div className="order-delivery-address">
+  <h3>Delivery Address</h3>
+
+  {order.deliveryAddress ? (
+    <div>
+      <h4>{order.deliveryAddress.fullName}</h4>
+      <p>{order.deliveryAddress.phone}</p>
+      <p>{order.deliveryAddress.street}</p>
+      <p>
+        {order.deliveryAddress.city}, {order.deliveryAddress.state}
+      </p>
+      <p>{order.deliveryAddress.pincode}</p>
+    </div>
+  ) : (
+    <p>Delivery address not available</p>
+  )}
+</div>
   <div className="order-products">
   <h3>Order Items</h3>
 

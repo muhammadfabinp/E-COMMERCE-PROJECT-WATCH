@@ -5,6 +5,8 @@ import { useMutation } from "@tanstack/react-query";
 import { useDispatch } from "react-redux";
 import { login } from "../redux/authSlice";
 import { getUsers } from "../services/userService";
+import { adminLogin } from "../redux/adminAuthSlice";
+import { loginAdmin } from "../services/adminService";
 import "../styles/Login.css";
 
 function Login() {
@@ -15,25 +17,45 @@ function Login() {
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
+
 const loginMutation = useMutation({
-    mutationFn: async () => {
-      const users = await getUsers();
+  mutationFn: async () => {
+    
+    const admin = await loginAdmin(email, password);
 
- const existingUser = users.find(
-        (user) =>
-          user.email === email &&
-          user.password === password
-      );
+    if (admin) {
+      return { type: "admin", data: admin };
+    }
 
-      if (!existingUser) {
-        throw new Error("Invalid email or password!");
-      }
+    
+    const users = await getUsers();
 
-      return existingUser;
-    },
+    const existingUser = users.find(
+      (user) =>
+        user.email === email &&
+        user.password === password
+    );
 
-    onSuccess: (user) => {
-     dispatch(
+    if (!existingUser) {
+      throw new Error("Invalid email or password!");
+    }
+
+  if (existingUser.isBlocked === true) {
+  throw new Error(
+    "Your account has been blocked by admin."
+  );
+}
+    return { type: "customer", data: existingUser };
+  },
+
+  onSuccess: (result) => {
+    if (result.type === "admin") {
+      dispatch(adminLogin(result.data));
+      navigate("/admin/dashboard", { replace: true });
+    } else {
+      const user = result.data;
+
+      dispatch(
         login({
           id: user.id,
           name: user.name,
@@ -41,13 +63,15 @@ const loginMutation = useMutation({
         })
       );
 
-      navigate("/");
-    },
+      navigate("/", { replace: true });
+    }
+  },
 
-    onError: (error) => {
-      setMessage(error.message || "Login failed!");
-    },
-  });
+  onError: (error) => {
+    setMessage(error.message || "Login failed!");
+  },
+});
+
 
   const handleLogin = (e) => {
     e.preventDefault();

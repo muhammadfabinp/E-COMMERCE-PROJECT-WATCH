@@ -1,0 +1,172 @@
+
+.checkout-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  color: #222;
+}
+
+.checkout-page h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.checkout-address,
+.checkout-summary {
+  background: #fff;
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.checkout-address h2,
+.checkout-summary h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.checkout-address-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.checkout-address-card:has(input:checked) {
+  border-color: #b08d57;
+  background: #fdfbf7;
+}
+
+.checkout-address-card label {
+  display: block;
+  cursor: pointer;
+}
+
+.checkout-address-card input {
+  margin-right: 10px;
+  accent-color: #b08d57;
+}
+
+.checkout-address-card strong {
+  font-size: 16px;
+}
+
+.checkout-address-card span {
+  color: #9a783f;
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+.checkout-address-card p {
+  margin: 7px 0 0 25px;
+  color: #666;
+  font-size: 14px;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.checkout-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.checkout-item h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.checkout-item p {
+  color: #666;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.checkout-summary > h3 {
+  text-align: right;
+  margin-top: 22px;
+  font-size: 21px;
+}
+
+.place-order-button,
+.checkout-cancel-btn {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin: 10px 10px 10px 0;
+}
+
+.place-order-button {
+  background: #b08d57;
+  color: white;
+}
+
+.place-order-button:hover {
+  background: #92713f;
+}
+
+.place-order-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.checkout-cancel-btn {
+  background: #eee;
+  color: #333;
+}
+
+.checkout-cancel-btn:hover {
+  background: #ddd;
+}
+
+@media (max-width: 600px) {
+  .checkout-page {
+    margin: 20px auto;
+    padding: 12px;
+  }
+
+  .checkout-page h1 {
+    font-size: 26px;
+  }
+
+  .checkout-address,
+  .checkout-summary {
+    padding: 16px;
+  }
+
+  .checkout-item {
+    gap: 12px;
+  }
+
+  .checkout-item img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .checkout-item h3 {
+    font-size: 15px;
+  }
+
+  .checkout-item p {
+    font-size: 13px;
+  }
+
+  .place-order-button,
+  .checkout-cancel-btn {
+    width: 100%;
+    margin: 7px 0;
+  }
+}

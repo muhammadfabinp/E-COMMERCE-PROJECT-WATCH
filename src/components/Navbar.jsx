@@ -49,7 +49,9 @@ const wishlistCount = wishlistQuery.data?.length || 0;
 
 {user ? (
   <div className="navbar-user">
-    <span>Hi, {user.name}</span>
+<Link to="/profile" className="navbar-profile">
+  {user?.name?.charAt(0).toUpperCase()}
+</Link>
     <button className="navbar-logout" onClick={handleLogout}>
       Logout
     </button>
