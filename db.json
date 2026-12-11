@@ -6,7 +6,7 @@
       "category": "Men",
       "price": 12999,
       "description": "Premium stainless steel chronograph with a sophisticated luxury finish.",
-      "stock": 3,
+      "stock": 10,
       "image": "/images/products/chrono-elite.jpg"
     },
     {
@@ -275,7 +275,7 @@
         "isPrimary": true
       },
       "createdAt": "2026-12-09T07:06:19.594Z",
-      "status": "shipped",
+      "status": "delivered",
       "id": "Jwuc-apSM5s"
     },
     {
@@ -325,6 +325,54 @@
       "createdAt": "2026-12-10T07:07:57.796Z",
       "status": "processing",
       "id": "bEx7UWqXDig"
+    },
+    {
+      "userId": "dJDkgeKt8FM",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        }
+      ],
+      "total": 12999,
+      "deliveryAddress": {
+        "fullName": "Muhammad Fabin",
+        "phone": "558864768",
+        "street": "Peringodan house palachiramad edarikode po 676501 malappuram district",
+        "city": "Malapuram",
+        "state": "Kerala",
+        "pincode": "67601",
+        "id": "1796793608425",
+        "isPrimary": true
+      },
+      "createdAt": "2026-12-10T10:24:18.833Z",
+      "status": "processing",
+      "id": "1GFujPjFLtI"
+    },
+    {
+      "userId": "dJDkgeKt8FM",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1,
+          "price": 12999
+        }
+      ],
+      "total": 12999,
+      "deliveryAddress": {
+        "fullName": "Muhammad Fabin",
+        "phone": "558864768",
+        "street": "Peringodan house palachiramad edarikode po 676501 malappuram district",
+        "city": "Malapuram",
+        "state": "Kerala",
+        "pincode": "67601",
+        "id": "1796793608425",
+        "isPrimary": true
+      },
+      "createdAt": "2026-12-10T10:25:04.129Z",
+      "status": "processing",
+      "id": "YY7f2dpZnIg"
     }
   ],
   "admins": [

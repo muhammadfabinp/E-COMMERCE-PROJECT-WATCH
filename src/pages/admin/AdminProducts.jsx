@@ -88,6 +88,11 @@ const sortedProducts = [...filteredProducts].sort((a, b) => {
   return 0;
 });
 
+const stockup=(product)=>{
+ return product.price * product.stock
+
+}
+
 const productsPerPage = 5;
 
 const indexOfLastProduct = currentPage * productsPerPage;
@@ -186,6 +191,7 @@ const deleteProductMutation = useMutation({
     alert("Product deleted successfully!");
   },
 });
+
 
 
 if (isLoading) {
@@ -476,6 +482,10 @@ className="w-full sm:w-auto px-6 py-3 rounded-xl bg-slate-900 text-white font-se
               <th className="px-6 py-4 font-semibold uppercase text-xs tracking-wider">
                 Actions
               </th>
+              
+               <th className="px-6 py-4 font-semibold uppercase text-xs tracking-wider">
+                stock total 
+              </th>
             </tr>
           </thead>
 
@@ -556,8 +566,13 @@ className="w-full sm:w-auto px-6 py-3 rounded-xl bg-slate-900 text-white font-se
                         Delete
                       </button>
 
+                      
                     </div>
                   </td>
+                  
+ <td className="px-6 py-4 font-semibold text-slate-800 whitespace-nowrap">
+                        {stockup(product)}
+                        </td> 
 
                 </tr>
               ))
